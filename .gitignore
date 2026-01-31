@@ -1,0 +1,114 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Environments
+.env
+.env.*
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Virtualenv
+venv/
+ENV/
+env/
+env.bak/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Django stuff (if present)
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# FastAPI / ASGI / Uvicorn
+uvicorn.log
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python language server / type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Pyright cache
+typings/
+
+# IDE metadata
+.ropeproject/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Coverage and test reports
+.coverage
+nosetests.xml
+coverage.xml
+*.cover
+
+# Misc
+*.swp
+*~
+.cache/
+
+# Package managers
+Pipfile.lock
+poetry.lock
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Local secrets and keys
+secrets.json
+*.pem
+*.key
+
